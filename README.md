@@ -144,7 +144,11 @@ This project helped me gain experience in:
 
 ## Author
 
-**Sweet Crumbs Bakery Website**
+**Mariya Baby**
+
+Electronics and Computer Engineering Student
+
+Aspiring Full Stack Web Developer
 
 Developed as a submission for **Task 3 – Full Stack Web Development Internship**
 
