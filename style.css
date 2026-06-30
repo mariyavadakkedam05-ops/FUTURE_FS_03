@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#fff8fb;
+    color:#333;
+    text-align:center;
+}
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(255,192,203,0.35), rgba(212,175,55,0.25)),
+    url("hero.jpeg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    background:rgba(255,255,255,0.72);
+    padding:50px;
+    border-radius:25px;
+    backdrop-filter:blur(8px);
+}
+
+.hero h1{
+    font-size:4rem;
+    color:#d46a92;
+}
+
+.hero p{
+    font-size:1.3rem;
+    margin:20px 0;
+}
+
+.btn{
+    display:inline-block;
+    background:linear-gradient(45deg,#f6c1d0,#d4af37);
+    padding:14px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+section{
+    padding:80px 8%;
+}
+
+h2{
+    color:#d46a92;
+    margin-bottom:25px;
+    font-size:2.2rem;
+}
+
+.about p{
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#d46a92;
+    margin-bottom:10px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+}
+
+.review-box{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    max-width:700px;
+    margin:auto;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+.review-box p{
+    margin:15px 0;
+}
+
+.whatsapp{
+    display:inline-block;
+    margin-top:20px;
+    background:#25D366;
+    color:white;
+    padding:14px 24px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+footer{
+    background:#f6c1d0;
+    padding:20px;
+}
+
+.fade-in{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all 1s ease;
+}
+
+.fade-in.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.3rem;
+    }
+
+    .overlay{
+        width:90%;
+        padding:30px;
+    }
+}
